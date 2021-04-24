@@ -17,7 +17,12 @@
      * 不同子类（继承父类、实现接口）调用相同的方法，产生不同的效果
     
 # 1.2 容器的框架图
-      
+     Collection--》list、set、queue
+     List--》Vector、ArrayList、LinkedList
+     set--》HashSet、TreeSet、LinkedHashSet。
+     Map--》HashMap、LinkedHashMap、HashTable、TreeMap
+     Iterator-->Collection
+     Utilties-->Collections  Arrays
 # 1.2  ArrayList 和linkedList有什么区别
 
 1.3  volatile 有什么作用
