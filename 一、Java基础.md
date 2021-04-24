@@ -24,6 +24,8 @@
      Iterator-->Collection
      Utilties-->Collections  Arrays
 # 1.2  ArrayList 和linkedList有什么区别
+    * ArrayList 底层是基于数组的，LinkedList底层是基于链表的。
+    
 
 1.3  volatile 有什么作用
    1.4  synchroized 是如何实现的，锁升级优化是怎样的过程
