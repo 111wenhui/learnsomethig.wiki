@@ -20,7 +20,14 @@
 ## List
 ### 常用的方法
     1. 删除指定元素
-
+       > redis命令：
+            lrem key count value :标识从list中移除和value值相同的元素，redis里面值相同就是字符串的比较？
+            ``count的含义：
+                         >0标识从列表头头开始比较，移除count个和value相同的元素；
+                         <0标识是从列表尾开始比较，移除count绝对值个和value相同的元素；
+                         =0标识查找所有的和value相同的元素（无所谓从头还是尾，效果相同）
+        >java方法
+         lrem(key, count, value);
 ## Hash
 ## Set
 ## ZSet
