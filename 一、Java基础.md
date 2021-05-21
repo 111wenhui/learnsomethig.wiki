@@ -34,9 +34,13 @@
 # 1.7  hashMap和hashTable有什么区别
 # 1.8  hashMap 的put的过成
 # 1.9  集合中为什么要有迭代器
-# 1.20  concurrentHashMap的底层结构
-# 1.21  concurrentHashMap 与HashTable的区别
-# 1.22  hashMap的长度为什么是2的幂次。
-# 1.23  HashSet如何检查重复。
-# 1.24  jdk 1.8 做了哪些优化
+# 1.10  concurrentHashMap的底层结构
+# 1.11  concurrentHashMap 与HashTable的区别
+# 1.12  hashMap的长度为什么是2的幂次。
+# 1.13  HashSet如何检查重复。
+# 1.14  jdk 1.8 做了哪些优化
+# 1.15  线程池
+## 作用
+## 核心参数
+## 过程
   
