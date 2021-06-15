@@ -43,4 +43,27 @@
 ## 作用
 ## 核心参数
 ## 过程
+# 1.16 值传递，引用传递
+  背景:今天在开发的过程中，遇到一个问题，一个变量在方法外定义为空，然后通过参数传递到方法里面，方法里面对对象进行赋值，方法结束后，这个对象还是空，java传递不是引用传递吗，为什么方法里面进行赋值不生效呢，如此，便进行一番探讨。
+  原理:java方法对象在方法中传递的时候，传递的是对象的地址，而方法体里面的对象会新建一个临时的对象，将这个对象的地址赋值为参数中对象的地址，如此，如果方法中对象的地址变了，那么其实是不影响参数中的地址的，只有他们都指向同一个地址的时候，方法体重临时对象的属性变了，那么，参数中的对象的属性也随之改变，因为他们指向的同一个对象，所以，一个改变另外一个也跟着改变了，所以，理解了这个原理，对于相对于各种的变形，也就理解了相应的正确结果。
+   其中，基本类型传递的是值，复杂类型传递的是地址，传递的的值的话，方法体中临时变量是将参数中值赋值给自己，传递的是地址的话，就看是否是同一个地址的修改，从这个角度去推断是否改变
+   例如1：
+   int num=0；
+   public void change(int num){num=0;}
+   change(num);num 的值不变
+   例如2：
+   String str="hello";
+   public void change(String str){str="world";}
+   change(str);//str 不变，因为String是不可变的，所以方法中的str是一个新地址对象，和原本字符串没有关系
+   例如3：
+   StringBuilder strBuilder=new StringBuilder("hello");
+   public void change(StringBuilder strBuilder){strBuilder.append("world");}
+   change(strBuilder);//strBuilder 变了，因为他们操作的是同一个地址的一个对象，对象的值变了。
+   例如4：
+   StringBuilder strBuilder=new StringBuilder("hello");
+   public void change(StringBuilder stringBuilder){stringBuilder=new StringBuilder("world");}
+   change(strBuilder);//strBuilder 不变，因为方法体中的临时变量是一个新的对象地址，是新的对象地址的值变了，所以不影响方法体外的对象的值，因为不是同一个地址，即不是同 
+   一个对象。
+   关于数组，数组也是引用对象，所以也是地址，如果重新赋值，那么是不同的新的对象，如果不重新赋值，那么就是原来的对象地址上修改。
+   关于临时变量这一说法可能不是很准确，其实是方法内一个变量是实参的一个副本形参，jvm中，每个方法的都是一个栈帧，方法中的局部变量和参数都存在栈帧中，随着方法的进入入栈，方法退出出栈。
   
