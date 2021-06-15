@@ -63,6 +63,6 @@
 `StringBuilder strBuilder=new StringBuilder("hello");`
 `public void change(StringBuilder stringBuilder){stringBuilder=new StringBuilder("world");}`
 `change(strBuilder);//strBuilder 不变，因为方法体中的临时变量是一个新的对象地址，是新的对象地址的值变了，所以不影响方法体外的对象的值，因为不是同一个地址，即不是同 一个对象。`
-`关于数组，数组也是引用对象，所以也是地址，如果重新赋值，那么是不同的新的对象，如果不重新赋值，那么就是原来的对象地址上修改。`
+* `关于数组，数组也是引用对象，所以也是地址，如果重新赋值，那么是不同的新的对象，如果不重新赋值，那么就是原来的对象地址上修改。`
 `关于临时变量这一说法可能不是很准确，其实是方法内一个变量是实参的一个副本形参，jvm中，每个方法的都是一个栈帧，方法中的局部变量和参数都存在栈帧中，随着方法的进入入栈，方法退出出栈。`
   
