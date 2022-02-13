@@ -23,6 +23,7 @@
      Map--》HashMap、LinkedHashMap、HashTable、TreeMap
      Iterator-->Collection
      Utilties-->Collections  Arrays
+     
 # 1.2  ArrayList 和linkedList有什么区别
     * ArrayList 底层是基于数组的，LinkedList底层是基于链表的。
     
