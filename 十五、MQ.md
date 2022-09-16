@@ -1,12 +1,12 @@
- 4.1 MQ的作用
-   4.2 MQ的选型，优缺点
-   4.2  kafka的模型
-   4.3  kafka的生产的过程
-   4.4  kafka消费的过程
-   4.5  kafka如何保证数据不丢失
-4.6 kafka如何保证数据不重复
-4.7 broker是如何实现动态发现的
-4.8 什么是consumerGroup
-4.9 分区数据是在哪里存储的
-4.10 rebalance的过程。
-4.11 kafka为什么快。
+# 4.1 MQ的作用
+# 4.2 MQ的选型，优缺点
+# 4.2  kafka的模型
+# 4.3  kafka的生产的过程
+# 4.4  kafka消费的过程
+# 4.5  kafka如何保证数据不丢失
+# 4.6 kafka如何保证数据不重复
+# 4.7 broker是如何实现动态发现的
+# 4.8 什么是consumerGroup
+# 4.9 分区数据是在哪里存储的
+# 4.10 rebalance的过程。
+# 4.11 kafka为什么快。
