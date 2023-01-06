@@ -12,7 +12,7 @@
  ##  6.8.1 入口
 public WebApplicationContext initWebApplicationContext(ServletContext servletContext) {
 
-       //上下文中获取“WebApplicationContext.ROOT_WEB_APPLICATION_CONTEXT_ATTRIBUTE”，如果不为空，则抛出异常
+_       //上下文中获取“WebApplicationContext.ROOT_WEB_APPLICATION_CONTEXT_ATTRIBUTE”，如果不为空，则抛出异常_
         
 		if (servletContext.getAttribute(WebApplicationContext.ROOT_WEB_APPLICATION_CONTEXT_ATTRIBUTE) != null) {
 			throw new IllegalStateException(
